@@ -2,8 +2,6 @@
 
 ### ALWAYS Coding.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Ninjastic2008&label=Profile views&color=0e75b6&style=flat" alt="Ninjastic2008" /> </p>
-
 - 🔭 I'm currently working on the **Ninja Ecosystem**
 
 - 🌱 I'm currently learning **C++**
