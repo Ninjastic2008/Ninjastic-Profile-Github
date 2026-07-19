@@ -2,7 +2,7 @@
 
 ### ALWAYS Coding.
 
-- 🔭 I'm currently working on the **Ninja Ecosystem**
+- 🔭 I'm currently working on the **Ninja EcoSystem**
 
 - 🌱 I'm currently learning **C++**
 
