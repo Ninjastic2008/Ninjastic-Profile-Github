@@ -11,7 +11,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/Ninjastic2008" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Ninjastic2008" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/Ninjastic2008" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Ninjastic2008" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/32957182/ninjastic-2008" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Ninjastic2008" height="30" width="40" /></a>
 <a href="https://leetcode.com/Ninjastic2008" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="Ninjastic2008" height="30" width="40" /></a>
 <a href="https://discord.gg/Ninjastic2008" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Ninjastic2008" height="30" width="40" /></a>
 </p>
